@@ -432,13 +432,13 @@ function updateClashReadout(scrambleCounts = false) {
   const diff = advPct - resPct;
   verdictEl.classList.remove("is-advent", "is-resist");
   if (diff >= 12) {
-    verdictEl.textContent = `降临派占优 +${diff}% · 智子封锁稳固`;
+    verdictEl.textContent = `降临派占优 +${diff}%`;
     verdictEl.classList.add("is-advent");
   } else if (diff <= -12) {
-    verdictEl.textContent = `抵抗派反扑 +${Math.abs(diff)}% · 强制断电警报`;
+    verdictEl.textContent = `抵抗派占优 +${Math.abs(diff)}%`;
     verdictEl.classList.add("is-resist");
   } else {
-    verdictEl.textContent = `拉锯临界 · 节点主权争夺中`;
+    verdictEl.textContent = `势均力敌 · 拉锯中`;
   }
 }
 
