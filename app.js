@@ -1,4 +1,4 @@
-import { SITE_DATA } from "./data.js?v=23";
+import { SITE_DATA } from "./data.js?v=24";
 import { soundFX } from "./audio.js?v=12";
 import { UnicornThreeStage } from "./scene3d.js?v=8";
 
@@ -766,8 +766,23 @@ if (platGrid && SITE_DATA.signal.links) {
   const f = document.createElement("a");
   f.className = "finale-social-link";
   f.href = lk.url;
-  f.target = "_blank";
-  f.rel = "noopener";
+  if (lk.isWechatMp) {
+    f.addEventListener("click", async (e) => {
+      e.preventDefault();
+      soundFX.playPing(720, 0.08);
+      const mpName = lk.mpName || "独角兽——清华第一降临派";
+      try { await navigator.clipboard.writeText(mpName); } catch {}
+      const labelSpan = f.querySelector("span");
+      if (labelSpan) {
+        const orig = labelSpan.textContent;
+        labelSpan.textContent = `已复制公众号名（微信搜一搜关注）`;
+        setTimeout(() => (labelSpan.textContent = orig), 2600);
+      }
+    });
+  } else {
+    f.target = "_blank";
+    f.rel = "noopener";
+  }
   f.innerHTML = `<span>${lk.label}</span><span class="finale-social-arrow" aria-hidden="true">↗</span>`;
   finaleLinks.appendChild(f);
 });

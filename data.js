@@ -319,10 +319,10 @@ export const SITE_DATA = {
   ],
 
   finaleChannels: [
-    { label: "微信公众号", url: "https://mp.weixin.qq.com/" },
-    { label: "抖音", url: "https://www.douyin.com/" },
-    { label: "小红书", url: "https://www.xiaohongshu.com/" },
-    { label: "X", url: "https://x.com/Unicorn_THU" },
+    { label: "微信公众号", url: "#wechat-mp", isWechatMp: true, mpName: "独角兽——清华第一降临派" },
+    { label: "抖音", url: "https://www.douyin.com/user/MS4wLjABAAAAnq50dvyY0nl_eB9MlSvL8rDoeq-Ua78V-JVL0orqSReL3ZOwC5hwBns5lI9lCQlk" },
+    { label: "小红书", url: "https://www.xiaohongshu.com/user/profile/695264230000000003012d1d" },
+    { label: "X", url: "https://x.com/ukrv7m" },
     { label: "GitHub", url: "https://github.com/ZhiX-Wang" },
     { label: "飞书知识库", url: "https://wcnpdpmv56yv.feishu.cn/wiki/ArtswK97Bi5WWKksPNbcNQtInqf" }
   ],
