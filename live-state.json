@@ -11,26 +11,19 @@
     {
       "id": "02",
       "status": "QUEUED",
-      "stateLabel": "5 分钟手写活人切片",
-      "title": "贯彻“人穷则反本”，不折腾自动发帖脚本，亲手写 1 …",
-      "detail": "贯彻“人穷则反本”，不折腾自动发帖脚本，亲手写 1 条 200–400 字“活人颗粒度”日常思考切片（可选《拿到 Offer 前不存在二选一》）发小红书，保留真实语气毛边。"
-    },
-    {
-      "id": "03",
-      "status": "QUEUED",
       "stateLabel": "网站最小 V1 上线与开源第",
       "title": "个人网站 UNICORN-01 砍掉多余特效按最小可…",
       "detail": "个人网站 UNICORN-01 砍掉多余特效按最小可用 V1 推上线（首页叙事 + 四文档脱敏镜像入口 + GitHub 仓库链接）。"
     },
     {
-      "id": "04",
+      "id": "03",
       "status": "QUEUED",
       "stateLabel": "网站最小 V1 上线与开源第",
       "title": "初始化 GitHub open-human-temp…",
       "detail": "初始化 GitHub open-human-template 空壳模板仓库，录制第 1 集《清华降临派 全网首次开源》（45–60 秒短平快钩子，截取高赞追问评论作前 3 秒开场）。"
     },
     {
-      "id": "05",
+      "id": "04",
       "status": "QUEUED",
       "stateLabel": "学业常规块 & 身体底线",
       "title": "嵌入式推进 2h 期末复习 + 刑法论文 1,500…",
