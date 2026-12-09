@@ -72,13 +72,13 @@ export const SITE_DATA = {
         altUnit: ""
       },
       {
-        key: "english",
-        label: "英文脱稿口播",
-        value: "5",
-        unit: "min",
-        altLabel: "输入源",
-        altValue: "AI播客",
-        altUnit: ""
+        key: "calories",
+        label: "每日热量摄入",
+        value: "2800+",
+        unit: "kcal",
+        altLabel: "当前体脂基线",
+        altValue: "~10",
+        altUnit: "%"
       },
       {
         key: "cutoff",
