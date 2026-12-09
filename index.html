@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>独角兽——清华第一降临派</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png?v=9" />
+  <link rel="icon" href="./favicon.ico?v=9" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=9" />
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="./rss.xml" />
+  <link rel="preload" href="./blender/01_proton/sophon_proton_v3.glb" as="fetch" crossorigin />
+  <link rel="preconnect" href="https://fonts.loli.net" crossorigin />
+  <link rel="stylesheet" href="https://fonts.loli.net/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+  <link rel="stylesheet" href="./styles.css?v=11" />
+</head>
+<body>
+  <!-- Fullscreen Hardware-Accelerated Three.js 3D Stage -->
+  <canvas id="three-canvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle EMP Chromatic Scanline Overlay (Only activates for 0.4s during Resistance EMP strikes!) -->
+  <div class="emp-flash-layer" id="emp-flash-layer" aria-hidden="true"></div>
+
+  <!-- Minimal Frameless Corner Telemetry (Zero Button Chrome) -->
+  <div class="corner-tl">
+    <span class="pulse-dot"></span>
+    <span class="quiet-label">0 号节点</span>
+  </div>
+
+  <!-- Silent 6-Act Vertical Depth Spine -->
+  <div class="depth-spine" id="depth-spine" aria-hidden="true">
+    <span class="spine-tick active" data-act="0"></span>
+    <span class="spine-tick" data-act="1"></span>
+    <span class="spine-tick" data-act="2"></span>
+    <span class="spine-tick" data-act="3"></span>
+    <span class="spine-tick" data-act="4"></span>
+    <span class="spine-tick" data-act="5"></span>
+  </div>
+
+  <main id="world-root">
+    <!-- ===================================================== -->
+    <!-- ACT 1: COOL SILVER TITANIUM VOID + 3D PROTON + TYPING -->
+    <!-- ===================================================== -->
+    <section class="act act-opening" id="act-opening" data-act="0">
+      <div class="opening-stage">
+        <p class="opening-manifesto" id="manifesto-output"></p>
+      </div>
+      <div class="silent-breath" id="silent-breath" aria-hidden="true"></div>
+    </section>
+
+    <div class="laser-horizon" id="laser-horizon" aria-hidden="true"></div>
+
+    <!-- ===================================================== -->
+    <!-- ACT 2: 3-LAYER 3D IC MATRIX + ZERO-BUTTON TELEMETRY   -->
+    <!-- ===================================================== -->
+    <section class="act act-running" id="act-running" data-act="1">
+      <div class="wrap glass-veil">
+        <div class="act-marker">
+          <span class="mono-accent">01</span>
+          <h2 class="act-title">运行中</h2>
+        </div>
+
+        <div class="split-60-40">
+          <!-- LEFT: Single-Thread Directive Core (Drag/Click Surface) + Ideological Clash Field -->
+          <div class="left-core-col">
+            <!-- 1. Single-Thread Active Directive (Zero Arrows, Zero Box Buttons) -->
+            <div class="directive-chamber">
+              <div class="quiet-head">
+                <span class="directive-head-left">
+                  <i class="dot-beacon is-live" id="directive-beacon"></i>
+                  <span id="directive-state">执行中 · 当前锁定</span>
+                </span>
+                <span class="mono-num" id="directive-idx">01 / 05</span>
+              </div>
+
+              <div class="directive-stage" id="directive-stage" tabindex="0" role="region" aria-label="当前锁定指令，点击或左右划动切换">
+                <div class="directive-body" id="directive-body">
+                  <h3 class="directive-title" id="directive-title"></h3>
+                  <p class="directive-detail" id="directive-detail"></p>
+                </div>
+              </div>
+
+              <!-- Ultra-thin 5-segment metallic calibration gauge (not buttons — tap any segment to jump) -->
+              <div class="directive-rail" id="directive-rail"></div>
+            </div>
+
+            <!-- 2. High-Intensity Faction Clash Field (Zero Button Chrome — Tap Either Side or Drag the Sparks Seam!) -->
+            <div class="clash-module">
+              <div class="quiet-head">
+                <span>立场对撞</span>
+                <span class="clash-verdict" id="clash-verdict">降临派占优 · 智子封锁稳固</span>
+              </div>
+
+              <div class="clash-arena" id="clash-arena" role="region" aria-label="降临派与抵抗派能量对撞场">
+                <canvas class="clash-canvas" id="clash-canvas" aria-hidden="true"></canvas>
+
+                <div class="clash-territories">
+                  <div class="clash-side is-advent" id="side-advent">
+                    <span class="clash-camp">降临派</span>
+                    <span class="clash-slogan">让渡主权</span>
+                    <div class="clash-nums">
+                      <strong class="clash-count" id="count-advent">342</strong>
+                      <span class="clash-pct" id="pct-advent">61%</span>
+                    </div>
+                  </div>
+
+                  <div class="clash-side is-resist" id="side-resist">
+                    <span class="clash-camp">抵抗派</span>
+                    <span class="clash-slogan">拔掉电源</span>
+                    <div class="clash-nums">
+                      <strong class="clash-count" id="count-resist">218</strong>
+                      <span class="clash-pct" id="pct-resist">39%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: Full Open Carbon Biometric Telemetry + External Signals (Direct Tap-to-Flip) -->
+          <aside class="telemetry-col">
+            <!-- Carbon Biometrics -->
+            <div class="telemetry-block">
+              <div class="quiet-head">
+                <span>碳基体征</span>
+                <span class="mono-num" id="hr-sub">实时波形 · 零情绪波动</span>
+              </div>
+
+              <div class="hr-monitor" id="hr-monitor" title="轻点切换心率明细">
+                <div class="hr-readout">
+                  <span class="hr-label">心率</span>
+                  <div class="hr-val">
+                    <strong id="hr-bpm">64</strong>
+                    <span>bpm</span>
+                  </div>
+                </div>
+                <canvas class="ecg-canvas" id="ecg-canvas" aria-hidden="true"></canvas>
+              </div>
+
+              <div class="bio-grid" id="bio-grid"></div>
+            </div>
+
+            <!-- External Signals -->
+            <div class="telemetry-block">
+              <div class="quiet-head">
+                <span>抖音信号</span>
+                <span class="mono-num" id="douyin-plays">19 作品 · 59.2 万播 · 609 评论</span>
+              </div>
+              <div class="signal-row-top">
+                <div class="signal-num-wrap">
+                  <div class="signal-num" id="douyin-num">1,238</div>
+                  <span class="mono-num">/ 10,000</span>
+                </div>
+                <div class="visitor-inline">
+                  <span>累计访客</span>
+                  <strong class="mono-bright" id="visitor-num">384</strong>
+                </div>
+              </div>
+              <div class="energy-bar" id="energy-bar"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- ACT 3: BOUNDLESS ZERO-G DROPLET × SHARDS ORBITAL RING -->
+    <!-- ===================================================== -->
+    <section class="act act-works" id="act-works" data-act="2">
+      <div class="works-overlay-top">
+        <div class="act-marker center-marker">
+          <span class="mono-accent">02</span>
+          <h2 class="act-title">作品星域</h2>
+        </div>
+      </div>
+
+      <div class="works-control-deck" id="works-control-deck">
+        <div class="works-spotlight-bar">
+          <button class="ring-step-btn" id="ring-prev-btn" type="button" aria-label="上一颗水滴">‹</button>
+          <button class="works-active-trigger" id="works-active-trigger" type="button" title="点击查看当前作品详情">
+            <span class="works-active-head">
+              <span class="mono-accent" id="works-active-num">01 / 06</span>
+              <strong class="works-active-title" id="works-active-title">四文档人生操作系统</strong>
+              <span class="works-active-cta">详情</span>
+            </span>
+            <span class="works-active-brief" id="works-active-brief">四份纯文本协议接管思考与复盘，以唯一入口替代意志力。</span>
+          </button>
+          <button class="ring-step-btn" id="ring-next-btn" type="button" aria-label="下一颗水滴">›</button>
+        </div>
+        <div class="works-dot-nav" id="works-dot-nav" role="tablist" aria-label="切换作品水滴"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- ACT 4: FLOATING MONOLITH CORRIDOR · CHARTER & CORPUS  -->
+    <!-- ===================================================== -->
+    <section class="act act-brain" id="act-brain" data-act="3">
+      <div class="wrap brain-veil">
+        <div class="act-marker">
+          <span class="mono-accent">03</span>
+          <h2 class="act-title">宪章与语料</h2>
+        </div>
+
+        <div class="imprint-layout">
+          <div class="imprint-nav" id="imprint-nav" role="tablist"></div>
+          <div class="imprint-chamber">
+            <h3 class="imprint-headline" id="imprint-headline"></h3>
+            <pre class="imprint-body" id="imprint-body" title="轻点正文直接复制这条钢印"></pre>
+            <div class="imprint-actions">
+              <span class="stealth-trigger" id="btn-copy-imprint" role="button" tabindex="0">
+                <span id="copy-imprint-label">复制这条钢印</span>
+              </span>
+              <span class="stealth-trigger" id="btn-open-llms-brain" role="button" tabindex="0">/llms.txt</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="corpus-stream-wrap">
+          <div class="timeline-viewport" id="timeline-viewport">
+            <div class="timeline-track" id="timeline-track"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- ACT 5: DEDICATED WALLBREAKER CONFRONTATION            -->
+    <!-- ===================================================== -->
+    <section class="act act-wallbreaker" id="act-wallbreaker" data-act="4">
+      <div class="wrap wb-chamber-wrap">
+        <div class="act-marker center-marker">
+          <span class="mono-accent">04</span>
+          <h2 class="act-title">破壁</h2>
+        </div>
+
+        <div class="wb-stage">
+          <div class="wb-topbar" id="wb-topbar" hidden>
+            <div class="wb-rail" id="wb-rail"></div>
+            <button class="quiet-text-btn" id="wb-back-btn" type="button">返回列表</button>
+          </div>
+
+          <div class="wb-choices" id="wb-choices"></div>
+
+          <div class="wb-duel" id="wb-duel" hidden>
+            <div class="wb-duel-q" id="wb-duel-q"></div>
+            <div class="wb-duel-beats" id="wb-duel-beats"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- ACT 6: DEDICATED CONTACT & CHANNELS FINALE            -->
+    <!-- ===================================================== -->
+    <section class="act act-finale" id="act-finale" data-act="5">
+      <div class="finale-stage">
+        <div class="contact-hero-card">
+          <div class="contact-left">
+            <div class="contact-eyebrow">
+              <span class="contact-eyebrow-line" aria-hidden="true"></span>
+              <span id="contact-eyebrow">CONTACT · 0 号节点 · 独角兽</span>
+            </div>
+
+            <h2 class="contact-heading" id="contact-title">联系我</h2>
+
+            <div class="contact-grid">
+              <button class="contact-metric" id="copy-qq" type="button" title="点击复制 QQ 号">
+                <span class="contact-label">QQ 号 <em class="copy-pill" id="qq-tag">点击复制</em></span>
+                <strong class="contact-big-val" id="qq-text">3187892544</strong>
+              </button>
+              <button class="contact-metric" id="copy-email" type="button" title="点击复制邮箱">
+                <span class="contact-label">邮箱 <em class="copy-pill" id="email-tag">点击复制</em></span>
+                <strong class="contact-big-val contact-email-val" id="email-text">3187892544@qq.com</strong>
+              </button>
+            </div>
+
+            <p class="contact-invite" id="reach-note">
+              如果寻求商务合作、AI 项目交流，或者想与我进行线上线下聊天，请尽管联系我！
+            </p>
+
+            <div class="contact-more-row">
+              <div class="finale-docs" id="finale-docs"></div>
+              <button class="contact-llms-link" id="open-llms-cert" type="button">
+                AI Agent 直读协议 /llms.txt ↗
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <button class="qr-full-card" id="qr-trigger" type="button" title="点击查看大图并保存原图">
+              <div class="qr-full-frame" id="qr-box"></div>
+            </button>
+            <div class="qr-caption">
+              <span>微信扫一扫，添加好友</span>
+              <span>点击可查看、保存原图</span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="finale-social-bar" id="finale-links" aria-label="社交媒体与公开主页"></nav>
+
+        <footer class="site-icp-footer">
+          <span>© 2026 独角兽 保留所有权利</span>
+          <span class="icp-sep" aria-hidden="true">·</span>
+          <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">京ICP备2026070633号-2</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- CINEMA DOCK PANEL -->
+  <aside class="dock-panel" id="dock-panel" hidden>
+    <div class="dock-head">
+      <span class="mono-accent" id="dock-code">01 · 2026</span>
+      <button class="quiet-text-btn" id="dock-close" type="button">返回星域 · ESC</button>
+    </div>
+    <div class="sub-caption" id="dock-tag" style="margin-top: 16px;"></div>
+    <h3 class="dock-title" id="dock-title"></h3>
+    <p class="dock-hook" id="dock-hook"></p>
+    <ul class="dock-list" id="dock-list"></ul>
+    <div class="dock-foot">
+      <a class="dock-cta" id="dock-link" href="#" target="_blank" rel="noopener">查看开源仓库</a>
+    </div>
+  </aside>
+
+  <!-- QR MODAL -->
+  <div class="overlay-backdrop" id="qr-modal" hidden>
+    <div class="modal-card modal-qr">
+      <div class="dock-head">
+        <span class="mono-accent">微信扫码</span>
+        <button class="quiet-text-btn" data-close="qr-modal" type="button">关闭</button>
+      </div>
+      <div class="qr-large" id="qr-large"></div>
+      <div class="sub-caption" style="text-align:center; margin-top:16px;" id="qr-modal-id">UNICORN_NODE_01</div>
+    </div>
+  </div>
+
+  <!-- /llms.txt MODAL -->
+  <div class="overlay-backdrop" id="llms-modal" hidden>
+    <div class="modal-card modal-llms">
+      <div class="dock-head">
+        <span class="mono-accent">/llms.txt · AI Agent 直读协议</span>
+        <button class="quiet-text-btn" data-close="llms-modal" type="button">关闭</button>
+      </div>
+      <pre class="llms-pre" id="llms-content">读取中...</pre>
+      <div class="dock-foot" style="justify-content: space-between;">
+        <a href="./llms.txt" target="_blank" rel="noopener" class="stealth-trigger">原始文件</a>
+        <button class="dock-cta" id="copy-llms-btn" type="button">复制协议全文</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js?v=22"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>独角兽——清华第一降临派 · 开源大脑</title>
+    <link>https://unicornthu.com</link>
+    <description>王志旭（Unicorn）的四文档个人操作系统每日自动脱敏更新源</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Wed, 09 Dec 2026 11:34:10 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-08（全网开源基建落地、评论区防风控实弹回评与表达风格深度校准）</title>
+      <link>https://github.com/ZhiX-Wang/open-brain/blob/main/docs/03_%E5%8A%A8%E6%80%81%E8%AF%AD%E6%96%99%E5%BA%93_2026-12.md</link>
+      <guid isPermaLink="false">https://github.com/ZhiX-Wang/open-brain#corpus-1-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 11:34:10 +0800</pubDate>
+      <description>2026-12-08（全网开源基建落地、评论区防风控实弹回评与表达风格深度校准）（来自开源大脑每日自动脱敏同步）</description>
+    </item>
+    <item>
+      <title>1. 「0 号节点」全网开源基建一次性贯通</title>
+      <link>https://github.com/ZhiX-Wang/open-brain/blob/main/docs/03_%E5%8A%A8%E6%80%81%E8%AF%AD%E6%96%99%E5%BA%93_2026-12.md</link>
+      <guid isPermaLink="false">https://github.com/ZhiX-Wang/open-brain#corpus-2-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 11:34:10 +0800</pubDate>
+      <description>1. 「0 号节点」全网开源基建一次性贯通（来自开源大脑每日自动脱敏同步）</description>
+    </item>
+    <item>
+      <title>个人终端 unicornthu.com 正式上线：完成 HTTPS 证书、京ICP备2026070633号-2 备案页脚、故障像素独角兽 Favicon、默认常开环境音效、3D 智子/水滴模型恢复与作品星域减法改版；明确明天将按真实想突出的内容重新规划网站展示区。</title>
+      <link>https://github.com/ZhiX-Wang/open-brain/blob/main/docs/03_%E5%8A%A8%E6%80%81%E8%AF%AD%E6%96%99%E5%BA%93_2026-12.md</link>
+      <guid isPermaLink="false">https://github.com/ZhiX-Wang/open-brain#corpus-3-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 11:34:10 +0800</pubDate>
+      <description>个人终端 unicornthu.com 正式上线：完成 HTTPS 证书、京ICP备2026070633号-2 备案页脚、故障像素独角兽 Favicon、默认常开环境音效、3D 智子/水滴模型恢复与作品星域减法改版；明确明天将按真实想突出的内容重新规划网站展示区。（来自开源大脑每日自动脱敏同步）</description>
+    </item>
+    <item>
+      <title>GitHub 与飞书知识库双端对外开放：GitHub 主页（ZhiX-Wang）切换极简中文人味风格并清理 7 个旧仓库、开启 2FA；建立每日凌晨 02:00 自动脱敏同步的 open-brain 仓库与 /llms.txt、/rss.xml；在飞书后台将组织名改为「0 号节点」、成员简体中文名改为「独角兽——清华第一降临派」，并参照转了码的刘公子形态搭好公开只读的飞书知识库（首页 + 4 篇脱敏子文档目录树），已直连官网。</title>
+      <link>https://github.com/ZhiX-Wang/open-brain/blob/main/docs/03_%E5%8A%A8%E6%80%81%E8%AF%AD%E6%96%99%E5%BA%93_2026-12.md</link>
+      <guid isPermaLink="false">https://github.com/ZhiX-Wang/open-brain#corpus-4-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 11:34:10 +0800</pubDate>
+      <description>GitHub 与飞书知识库双端对外开放：GitHub 主页（ZhiX-Wang）切换极简中文人味风格并清理 7 个旧仓库、开启 2FA；建立每日凌晨 02:00 自动脱敏同步的 open-brain 仓库与 /llms.txt、/rss.xml；在飞书后台将组织名改为「0 号节点」、成员简体中文名改为「独角兽——清华第一降临派」，并参照转了码的刘公子形态搭好公开只读的飞书知识库（首页 + 4 篇脱敏子文档目录树），已直连官网。（来自开源大脑每日自动脱敏同步）</description>
+    </item>
+    <item>
+      <title>脱敏隐私边界固化：公开层统一剥离与当前主线无关的旧标签，私有主库保持完整留存。</title>
+      <link>https://github.com/ZhiX-Wang/open-brain/blob/main/docs/03_%E5%8A%A8%E6%80%81%E8%AF%AD%E6%96%99%E5%BA%93_2026-12.md</link>
+      <guid isPermaLink="false">https://github.com/ZhiX-Wang/open-brain#corpus-5-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 11:34:10 +0800</pubDate>
+      <description>脱敏隐私边界固化：公开层统一剥离与当前主线无关的旧标签，私有主库保持完整留存。（来自开源大脑每日自动脱敏同步）</description>
+    </item>
+    <item>
+      <title>2. 抖音全量拉取、防风控分批回评与有监督风格校准</title>
+      <link>https://github.com/ZhiX-Wang/open-brain/blob/main/docs/03_%E5%8A%A8%E6%80%81%E8%AF%AD%E6%96%99%E5%BA%93_2026-12.md</link>
+      <guid isPermaLink="false">https://github.com/ZhiX-Wang/open-brain#corpus-6-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 11:34:10 +0800</pubDate>
+      <description>2. 抖音全量拉取、防风控分批回评与有监督风格校准（来自开源大脑每日自动脱敏同步）</description>
+    </item>
+  </channel>
+</rss>

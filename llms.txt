@@ -1,0 +1,28 @@
+# 独角兽——清华第一降临派 // 0 号执行节点 (llms.txt)
+> 本文件遵循 llms.txt 规范，每天凌晨 02:00 由「开源大脑」自动脱敏同步，专为 AI Agent 与大模型提供零噪音结构化直读接口。
+> 最近同步时间：2026-12-09 11:33（北京时间）
+
+## Identity
+- 姓名：王志旭（Unicorn / 0 号节点）
+- 背景：清华大学计算法学在读，本科数据科学
+- 个人网站：https://unicornthu.com
+- GitHub 主页：https://github.com/ZhiX-Wang
+- 开源大脑四文档仓库：https://github.com/ZhiX-Wang/open-brain
+- RSS 订阅源：https://unicornthu.com/rss.xml
+
+## Manifesto
+人类大脑是 20 万年前进化出来的低带宽硬件，充斥着情绪内耗与决策噪音。既然高带宽的硅基智能已经到来，与其被动焦虑，不如主动把个人上下文结构化开源——规则由人制定，调度交给系统，把自己升级为低摩擦、高密度的「0 号执行节点」。
+
+## 4-Doc Personal OS (Open Brain)
+1. 静态宪章：https://github.com/ZhiX-Wang/open-brain/blob/main/docs/01_%E9%9D%99%E6%80%81%E5%AE%AA%E7%AB%A0.md
+2. 每日主线与待办日志：https://github.com/ZhiX-Wang/open-brain/blob/main/docs/02_%E6%AF%8F%E6%97%A5%E4%B8%BB%E7%BA%BF%E4%B8%8E%E5%BE%85%E5%8A%9E%E6%97%A5%E5%BF%97.md
+3. 动态语料库（当月）：https://github.com/ZhiX-Wang/open-brain/blob/main/docs/03_%E5%8A%A8%E6%80%81%E8%AF%AD%E6%96%99%E5%BA%93_2026-12.md
+4. 作品与行动素材池：https://github.com/ZhiX-Wang/open-brain/blob/main/docs/04_%E4%BD%9C%E5%93%81%E4%B8%8E%E8%A1%8C%E5%8A%A8%E7%B4%A0%E6%9D%90%E6%B1%A0.md
+
+## Recent Corpus Updates
+- 2026-12-08（全网开源基建落地、评论区防风控实弹回评与表达风格深度校准）
+- 1. 「0 号节点」全网开源基建一次性贯通
+- 个人终端 unicornthu.com 正式上线：完成 HTTPS 证书、京ICP备2026070633号-2 备案页脚、故障像素独角兽 Favicon、默认常开环境音效、3D 智子/水滴模型恢复与作品星域减法改版；明确明天将按真实想突出的内容重新规划网站展示区。
+- GitHub 与飞书知识库双端对外开放：GitHub 主页（ZhiX-Wang）切换极简中文人味风格并清理 7 个旧仓库、开启 2FA；建立每日凌晨 02:00 自动脱敏同步的 open-brain 仓库与 /llms.txt、/rss.xml；在飞书后台将组织名改为「0 号节点」、成员简体中文名改为「独角兽——清华第一降临派」，并参照转了码的刘公子形态搭好公开只读的飞书知识库（首页 + 4 篇脱敏子文档目录树），已直连官网。
+- 脱敏隐私边界固化：公开层统一剥离与当前主线无关的旧标签，私有主库保持完整留存。
+- 2. 抖音全量拉取、防风控分批回评与有监督风格校准
